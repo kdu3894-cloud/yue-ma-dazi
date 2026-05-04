@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://apis.map.qq.com/ws/place/v1/search?keyword=$\\(printf '麻将馆')",
+      "Bash(curl -Gso /dev/null -w '%{url_effective}' --data-urlencode @- \"\")",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "PowerShell($src = \"c:\\\\Users\\\\15215\\\\.openclaw\\\\workspace\\\\yue-ma-dazi\\\\.next\\\\standalone\\\\yue-ma-dazi\"; $dst = \"c:\\\\Users\\\\15215\\\\.openclaw\\\\workspace\\\\yue-ma-dazi\\\\deploy\"; Remove-Item $dst -Recurse -Force -ErrorAction SilentlyContinue; New-Item -ItemType Directory $dst -Force | Out-Null; robocopy \"$src\" \"$dst\" /E /NFL /NDL | Select-Object -Last 2; robocopy \"$src\\\\..\\\\..\\\\static\" \"$dst\\\\.next\\\\static\" /E /NFL /NDL | Select-Object -Last 2; robocopy \"c:\\\\Users\\\\15215\\\\.openclaw\\\\workspace\\\\yue-ma-dazi\\\\public\" \"$dst\\\\public\" /E /NFL /NDL | Select-Object -Last 2)"
+    ]
+  }
+}

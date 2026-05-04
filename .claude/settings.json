@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s -F \"file=@/tmp/yue-ma-dazi.tar.gz\" -F \"expire=1\" https://file.io)",
+      "Bash(curl -s -o NUL -w \"%{http_code}\" http://localhost:3000/login)",
+      "Bash(curl -s -o NUL -w \"%{http_code}\" http://localhost:8080/login)",
+      "PowerShell($p = Get-NetTCPConnection -LocalPort 3000 -ErrorAction SilentlyContinue; if \\($p\\) { Stop-Process -Id $p.OwningProcess -Force }; $p2 = Get-NetTCPConnection -LocalPort 3001 -ErrorAction SilentlyContinue; if \\($p2\\) { Stop-Process -Id $p2.OwningProcess -Force }; Write-Output \"ports cleared\")",
+      "Bash(npm install *)",
+      "Bash(npx next *)",
+      "Bash(Get-ChildItem \"c:\\\\Users\\\\15215\\\\.openclaw\\\\workspace\\\\yue-ma-dazi\\\\.next\\\\standalone\" -Directory)",
+      "Bash(Select-Object Name)",
+      "PowerShell($src = \"c:\\\\Users\\\\15215\\\\.openclaw\\\\workspace\\\\yue-ma-dazi\\\\.next\\\\standalone\\\\yue-ma-dazi\"; $dst = \"c:\\\\Users\\\\15215\\\\.openclaw\\\\workspace\\\\yue-ma-dazi\\\\deploy\"; robocopy \"$src\" \"$dst\" /E /NFL /NDL)",
+      "Bash(node -e \"const bcrypt = require\\('bcryptjs'\\); console.log\\(bcrypt.hashSync\\('123456789', 10\\)\\)\")",
+      "Bash(powershell.exe -ExecutionPolicy Bypass -File \"deploy\\\\package.ps1\")",
+      "Bash(powershell.exe -Command ' *)",
+      "PowerShell(.\\\\deploy\\\\package.ps1)",
+      "Bash(scp -o StrictHostKeyChecking=no -o ConnectTimeout=10 \"deploy/yue-ma-dazi-20260504-173452.zip\" \"administrator@121.41.188.210:D:\\\\\\\\\")",
+      "Bash(npx --yes qrcode \"http://121.41.188.210:3000/login\")",
+      "Bash(nslookup mjdd.online)",
+      "Bash(ssh -o StrictHostKeyChecking=no -o ConnectTimeout=10 ubuntu@8.156.91.25 \"echo connected\")",
+      "Bash(sshpass -p 'Aa4597@xue' ssh -o StrictHostKeyChecking=no ubuntu@8.156.91.25 \"echo connected && uname -a\")",
+      "Bash(node -e ' *)"
+    ]
+  }
+}

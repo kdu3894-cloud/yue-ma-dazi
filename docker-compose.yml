@@ -1,0 +1,19 @@
+# 国内服务器部署配置
+# 前置条件：需要先自建 Supabase（见下方说明）或使用国内 PostgreSQL 服务
+
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_SUPABASE_URL=${NEXT_PUBLIC_SUPABASE_URL}
+      - NEXT_PUBLIC_SUPABASE_ANON_KEY=${NEXT_PUBLIC_SUPABASE_ANON_KEY}
+      - NEXT_PUBLIC_TENCENT_MAP_KEY=${NEXT_PUBLIC_TENCENT_MAP_KEY}
+    restart: always
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
